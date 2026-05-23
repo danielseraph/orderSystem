@@ -1,0 +1,32 @@
+﻿// OrderSystem.Infrastructure/Persistence/DesignTimeDbContextFactory.cs
+namespace OrderSystem.Infrastructure.Persistence;
+
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Design;
+using Microsoft.Extensions.Configuration;
+using System.IO;
+
+internal class DesignTimeDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
+{
+    public AppDbContext CreateDbContext(string[] args)
+    {
+        // Try environment variable first, then appsettings.json
+        var envConn = Environment.GetEnvironmentVariable("ConnectionStrings__Postgres")
+                      ?? Environment.GetEnvironmentVariable("POSTGRES_CONNECTION");
+
+        var builder = new ConfigurationBuilder()
+            .SetBasePath(Directory.GetCurrentDirectory())
+            .AddJsonFile("appsettings.json", optional: true)
+            .AddEnvironmentVariables();
+
+        var configuration = builder.Build();
+
+        var connectionString = envConn ?? configuration.GetConnectionString("Postgres")
+                               ?? "Host=localhost;Port=5432;Database=OrderSystem;Username=postgres;Password=postgres";
+
+        var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
+        optionsBuilder.UseNpgsql(connectionString, b => b.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName));
+
+        return new AppDbContext(optionsBuilder.Options);
+    }
+}

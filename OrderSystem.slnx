@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OrderSystem.Api/OrderSystem.Api.csproj" Id="62fc7fed-1938-4bf4-a00a-ff2cf025b59a" />
+  <Project Path="OrderSystem.Application/OrderSystem.Application.csproj" Id="fe1cdf46-1bb3-4ed7-8a48-2be37ceffef1" />
+  <Project Path="OrderSystem.Domain/OrderSystem.Domain.csproj" Id="7ca853fd-6010-4f0d-bb6d-a958be8c49ae" />
+  <Project Path="OrderSystem.Infrastructure/OrderSystem.Infrastructure.csproj" Id="c243d579-bcd8-4361-b9c1-df764a3ec4b9" />
+  <Project Path="OrderSystem.Workers/OrderSystem.Workers.csproj" Id="3a2e3bfa-2b5b-419f-9568-b295076e9048" />
+</Solution>

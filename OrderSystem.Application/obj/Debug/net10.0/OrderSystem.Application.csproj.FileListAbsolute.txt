@@ -1,0 +1,15 @@
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\bin\Debug\net10.0\OrderSystem.Application.deps.json
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\bin\Debug\net10.0\OrderSystem.Application.dll
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\bin\Debug\net10.0\OrderSystem.Application.pdb
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.csproj.AssemblyReference.cache
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.AssemblyInfoInputs.cache
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.AssemblyInfo.cs
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.dll
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\refint\OrderSystem.Application.dll
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSystem.Application.pdb
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\ref\OrderSystem.Application.dll
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\bin\Debug\net10.0\OrderSystem.Domain.dll
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\bin\Debug\net10.0\OrderSystem.Domain.pdb
+C:\Users\ADMIN\OneDrive\Desktop\Projects\OrderSystem\OrderSystem.Application\obj\Debug\net10.0\OrderSys.2449CAEB.Up2Date
